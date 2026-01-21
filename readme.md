@@ -1,10 +1,10 @@
-## Sistema de Cadastro em C ##
+# Sistema de Cadastro em C 
 
 Projeto desenvolvido em C com objetivo de praticar conceitos fundamentais de programção estruturada, manipulação de dados e criação de interfaces em modo texto (CMD/Console).
 
 Este sistema permite o cadastro e gerenciamento de clientes e produtos, simulando um pequeno sistema administrativo executado totalmente no terminal.
 
-## Objetivos do Projeto ##
+## Objetivos do Projeto 
 
 -> Consolidar os conhecimentos em C
 
@@ -16,27 +16,27 @@ Este sistema permite o cadastro e gerenciamento de clientes e produtos, simuland
 
 -> Simular um sistema real de administração de estoque
 
-## Funcionalidades ## 
+## Funcionalidades 
 
-// Clientes: 
-
--> Cadastro
--> Listagem
--> Atualização de dados
-
-// Produtos: 
+### Clientes: 
 
 -> Cadastro
 -> Listagem
 -> Atualização de dados
 
-// Interface: 
+### Produtos: 
+
+-> Cadastro
+-> Listagem
+-> Atualização de dados
+
+### Interface: 
 
 -> Menu interativo no terminal (CMD)
 -> Navegação por opções numéricas 
 -> Validaão de entradas
 
-## Tecnologias Utilizadas ## 
+## Tecnologias Utilizadas  
 
 -> Linguagem C
 
@@ -46,19 +46,25 @@ Este sistema permite o cadastro e gerenciamento de clientes e produtos, simuland
 
 -> Arquivos .c e .h
 
-## Estrutura do Projeto ##
+## Estrutura do Projeto 
 
--main.c
--cliente.c
--cliente.h
--produtos.c
--produtos.h
--interface.c
--interface.h
+- main.c
 
-// cada arquivo é responsável por rodar sua parte específica, facilitando a manutenção e entendimento do código //
+- cliente.c
 
-## Autor ## 
+- cliente.h
+
+- produtos.c
+
+- produtos.h
+
+- interface.c
+
+- interface.h
+
+Cada arquivo é responsável por rodar sua parte específica, facilitando a manutenção e entendimento do código 
+
+## Autor 
 
 Desenvolvido por Luís Otávio
 
